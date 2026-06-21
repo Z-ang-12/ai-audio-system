@@ -1,0 +1,6 @@
+.env
+venv/
+*.log
+*.mp3
+research_db/
+customer_service.db
